@@ -1,4 +1,4 @@
-# Plugin API
+# Creating Plugin
 
 You can create your own plugins with custom effects for **XmasLights**.
 
