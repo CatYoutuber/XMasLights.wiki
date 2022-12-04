@@ -30,39 +30,33 @@ namespace TestEffects
 }
 ```
 
-`Effect1` is an effect
+`Effect1` is an effect\
 Example effect code:
 ```
 using System;
 using System.Drawing;
-using XMasLights;
 using XMasLights.PlugInSystem;
 
 namespace TestEffects
 {
-	class Effect1 : ILightsEffect
-	{
-		public void FillColors(Color[] arr, int nLights)
-		{
-			Color[] cls = { Color.Red, Color.Lime, Color.Blue, Color.Aqua, Color.Yellow, Color.Magenta };
-			for(int i = 0; i < nLights; i++)
-				arr[i] = cls[(Environment.TickCount / 500) % 6];
-		}
+   class Effect1 : ILightsEffect
+   {
+      public void FillColors(Color[] arr, int nLights) {
+         for(int i = 0; i < nLights; i++)
+            arr[i] = Color.White; //Enables all lights
+      }
 
-		public string GetDescription()
-		{
-			return "Дескрипшин";
-		}
+      public string GetDescription() {
+         return "Effect Description";
+      }
 
-		public string GetName()
-		{
-			return "Нейм";
-		}
+      public string GetName() {
+         return "Effect Name";
+      }
 
-		public int GetRequiredFrameRate()
-		{
-			return 10;
-		}
-	}
+      public int GetRequiredFrameRate() {
+         return 10;
+      }
+   }
 }
 ```
