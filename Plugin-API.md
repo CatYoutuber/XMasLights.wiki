@@ -16,15 +16,15 @@ namespace TestEffects
    class TestEffects : IEffectCollection
    {
       public ILightsEffect[] GetEffects() {
-         return new ILightsEffect[] { new Effect1() };
+         return new ILightsEffect[] { new Effect1() }; //Effect collection
       }
 
       public string GetPlugInDescription() {
-         return "Тест Еффектс Плагин дескрипшын";
+         return "Plugin Description";
       }
 
       public string GetPlugInName() {
-         return "Тест Еффектс Плагин бай КетЮтубер";
+         return "Plugin Name";
       }
    }
 }
@@ -55,7 +55,7 @@ namespace TestEffects
       }
 
       public int GetRequiredFrameRate() {
-         return 10;
+         return 10; //Update Rate (in frames per second(FPS))
       }
    }
 }
