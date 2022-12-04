@@ -7,7 +7,7 @@ To create plugin create empty .NET Framework project in your IDE and add link to
 Then create `class` that inherit interface `IEffectCollection`
 
 Example of plugin code:
-`
+```
 using System;
 using XMasLights.PlugInSystem;
 namespace TestEffects
@@ -25,4 +25,4 @@ namespace TestEffects
       }
    }
 }
-`
+```
