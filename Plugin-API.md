@@ -30,7 +30,7 @@ namespace TestEffects
 }
 ```
 
-`Effect1` is an effect\
+`Effect1` is a class that inherits `ILightsEffect`\
 Example effect code:
 ```
 using System;
