@@ -60,3 +60,6 @@ namespace TestEffects
    }
 }
 ```
+
+Now compile it and put your plugin into _plugins_ folder in app root directory.
+Don't forget to put `PlugInSystem.dll` and all libs used by your plugin in the _plugins_ folder.
