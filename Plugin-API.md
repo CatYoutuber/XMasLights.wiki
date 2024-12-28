@@ -26,6 +26,13 @@ namespace TestEffects
       public string GetPlugInName() {
          return "Plugin Name";
       }
+
+      public string HasWebsite() {
+         return true;
+      }
+      public string GetPlugInWebsite() {
+         return "http://webisite.com";
+      }
    }
 }
 ```
